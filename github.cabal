@@ -31,8 +31,8 @@ copyright:
   Copyright 2012-2013 Mike Burns, Copyright 2013-2015 John Wiegley, Copyright 2016-2021 Oleg Grenrus
 
 tested-with:
-  GHC == 9.14.1
-  GHC == 9.12.4
+  GHC == 9.14.2
+  GHC == 9.12.5
   GHC == 9.10.3
   GHC == 9.8.4
   GHC == 9.6.7
@@ -43,7 +43,6 @@ tested-with:
   GHC == 8.8.4
   GHC == 8.6.5
   GHC == 8.4.4
-  GHC == 8.2.2
 
 extra-doc-files:
   README.md
